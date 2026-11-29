@@ -1,0 +1,161 @@
+.projectContainer {
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+.projectSectionContainer {
+  margin-bottom: 80px;
+}
+.dynTitle {
+  font-size: 25px;
+  font-weight: 500;
+  margin-bottom: 20px;
+  color: #314d36;
+}
+.projectGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 4fr);
+  gap: 20px;
+}
+.projectCardImg img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.projectCardTitle {
+  font-size: 18px;
+  font-weight: 500;
+  color: #2a3f2d;
+}
+.projectCardDesc {
+  font-size: 14px;
+  font-weight: 400;
+  color: #979797;
+}
+.projectCardBtn button {
+  background-color: transparent;
+
+  padding: 5px;
+  border-radius: 5px;
+  border: none;
+}
+.projectCardBtn button a {
+  font-size: 16px;
+  font-weight: 500;
+  color: #2a3f2d;
+  text-decoration: none;
+}
+.projectCardBtn button:hover {
+  transform: scale(1.05);
+  text-decoration: underline;
+}
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.project-card {
+  border: 1px solid #e5e5e5;
+  border-radius: 18px;
+  overflow: hidden;
+  background: #fff;
+  transition: 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+}
+
+.project-image {
+  width: 100%;
+  height: 250px;
+  overflow: hidden;
+}
+
+.project-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  transition: 0.4s ease;
+}
+
+.project-card:hover .project-image img {
+  transform: scale(1.04);
+}
+
+.project-content {
+  padding: 25px;
+}
+
+.project-category {
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.project-content h3 {
+  font-size: 28px;
+  margin: 8px 0 3px;
+}
+
+.project-content h5 {
+  font-size: 15px;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.project-content p {
+  line-height: 1.6;
+  margin-bottom: 18px;
+}
+
+.project-technologies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 22px;
+}
+
+.project-technologies span {
+  padding: 6px 10px;
+  border-radius: 6px;
+  background: #f3f3f3;
+  font-size: 12px;
+}
+
+.project-links {
+  display: flex;
+  gap: 12px;
+}
+
+.project-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 15px;
+  border-radius: 7px;
+  text-decoration: none;
+  font-size: 14px;
+}
+@media screen and (max-width: 992px) {
+  .projects-grid {
+    display: grid;
+    grid-template-columns: 12fr;
+  }
+}
+@media screen and (max-width: 556px) {
+  .dynTitle {
+    font-size: 20px;
+  }
+  .project-content h3 {
+    font-size: 23px;
+  }
+  .project-content h5 {
+    font-size: 14px;
+  }
+  .project-content p {
+    font-size: 16px;
+  }
+}

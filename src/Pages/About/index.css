@@ -1,0 +1,241 @@
+.aboutContainer {
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+/* about here section  */
+.aboutHere {
+  height: 300px;
+  /* background-image: url('../../assets/images/Frame\ 8.png'); */
+  background-color: #eaefec4d;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  width: 100%;
+  margin-bottom: 50px;
+  /* border-bottom: 1px solid rgb(224, 224, 224); */
+}
+
+.aboutheroSub {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+.aboutMeTitle {
+  text-align: center;
+  font-size: 30px;
+  font-weight: 500;
+  color: #2a3f2d;
+}
+.aboutSectionContainer {
+  margin-bottom: 50px;
+}
+.aboutSectionBG {
+  background-color: #eaefec4d;
+  padding: 50px 0px;
+  margin-top: 70px;
+}
+.aboutSectionGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 6fr);
+  gap: 30px;
+}
+.aboutMenu {
+  display: grid;
+  grid-template-columns: repeat(3, 4fr);
+  gap: 20px;
+  margin-bottom: 20px;
+}
+.tabItem {
+  border: none;
+  background-color: rgba(20, 40, 25, 0.5);
+
+  padding: 10px;
+  width: 100%;
+  border-radius: 50px;
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+}
+.activeTab {
+  border: none;
+  background-color: #f4c83a;
+  padding: 10px;
+  width: 100%;
+  border-radius: 50px;
+  color: #2a3f2d;
+  font-size: 16px;
+  font-weight: 500;
+}
+.aboutSectionLeft div {
+  margin-bottom: 15px;
+}
+.aboutSectionRight {
+  background-color: #2a3f2d;
+  padding: 20px;
+  border-radius: 20px;
+}
+.aboutmeText {
+  font-size: 18px;
+  font-weight: 500;
+  color: #2a3f2d;
+}
+.aboutmeTitle {
+  font-size: 40px;
+  font-weight: 500;
+  color: #2a3f2d;
+}
+.aboutmeDesc {
+  font-size: 16px;
+  font-weight: 400;
+  color: #2a3f2d;
+}
+.followContainer {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+.followIcon {
+  border: 1px solid #2a3f2d;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  text-align: center;
+}
+.followIcon:hover {
+  transform: scale(1.05);
+}
+.followIcon a {
+  color: #2a3f2d;
+  text-decoration: none;
+  font-size: 22px;
+}
+.experienceGrid {
+  display: grid;
+  grid-template-columns: 12fr;
+  gap: 20px;
+}
+.educationGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 6fr);
+  gap: 20px;
+}
+.experienceCard > :first-child {
+  font-size: 18px;
+  font-weight: 500;
+  color: #f4c83a;
+}
+.experienceCard > :nth-child(2) {
+  font-size: 16px;
+  font-weight: 400;
+  color: #ffffff;
+}
+.experienceCard > :nth-child(3) {
+  font-size: 14px;
+  font-weight: 400;
+  color: #c4c4c4;
+}
+.experienceCard > :last-child {
+  font-size: 14px;
+  font-weight: 400;
+  color: #d2d2d2;
+}
+.skillsGrid {
+  display: grid;
+  grid-template-rows: 12fr;
+  gap: 10px;
+}
+.skillsList {
+  display: grid;
+  grid-template-columns: repeat(3, 4fr);
+  gap: 10px;
+}
+.skillsList li {
+  list-style: none;
+  font-size: 16px;
+  font-weight: 400;
+  color: white;
+}
+.skillsList li span {
+  padding-right: 5px;
+}
+.skillsCard > :first-child {
+  font-size: 18px;
+  font-weight: 500;
+  color: #f4c83a;
+}
+
+.aboutBtnDownload button {
+  border: none;
+  background-color: #f4c83a;
+  padding: 8px 15px;
+  border-radius: 50px;
+}
+.aboutBtnDownload button a {
+  text-decoration: none;
+  color: #2a3f2d;
+  font-size: 16px;
+  font-weight: 500;
+}
+.aboutBtnDownload button:hover {
+  transform: scale(1.05);
+}
+@media screen and (max-width:992px) {
+  .aboutSectionGrid{
+    display: grid;
+    grid-template-columns: 12fr;
+  }
+     .aboutSectionBG{
+    margin-top: 10px;
+    padding: 10px;
+   }
+}
+@media screen and (max-width:776px){
+  .educationGrid{
+    display: grid;
+    grid-template-columns: 12fr;
+  }
+}
+@media screen and (max-width:556px){
+  .aboutmeTitle{
+    font-size: 35px;
+  }
+  .aboutmeDesc{
+    font-size: 14px;
+  }
+  .aboutBtnDownload button a{
+    font-size: 14px;
+  }
+  .aboutmeText{
+    font-size: 16px;
+  }
+  .tabItem{
+    font-size: 14px;
+  }
+  .experienceCard > :first-child{
+    font-size: 16px;
+  }
+  .experienceCard > :nth-child(2){
+    font-size: 16px;
+  }
+  .aboutMeTitle{
+    font-size: 25px;
+  }
+  .skillsList{
+    display: grid;
+    grid-template-columns: repeat(2,6fr);
+  }
+}
+@media screen and (max-width:456px){
+  .aboutmeTitle{
+    font-size: 25px;
+  }
+  .aboutMenu{
+    gap: 5px;
+  }
+  .aboutSectionRight{
+    padding: 15px;
+  }
+
+}
