@@ -46,7 +46,7 @@ export const HomeHeroSection = () => {
                 <button>
                   <a href="/Gayathri-G.pdf" download>
                     Download Resume
-                    <span className="ps-2">
+                    <span className="ps-2 d-none d-sm-inline">
                       <FaCloudDownloadAlt />
                     </span>
                   </a>
@@ -55,7 +55,7 @@ export const HomeHeroSection = () => {
               <div className="homeBtnView">
                 <button onClick={()=>navigate("/projects")}>
                   View Projects
-                  <span className="ms-2">
+                  <span className="ms-2 d-none d-sm-inline">
                     <BsArrowUpRight />
                   </span>
                 </button>
